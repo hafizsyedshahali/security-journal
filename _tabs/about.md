@@ -23,4 +23,4 @@ New here? The [Start here](../learning-path/) page lists every post in order.
 - Portfolio: [shahali.dev](https://www.shahali.dev)
 - [LinkedIn](https://www.linkedin.com/in/hafizsyedshahali)
 - [GitHub](https://github.com/hafizsyedshahali)
-- Email: [hello@shahali.dev](mailto:hello@shahali.dev)
+- Email: [hafizsyedshahali@gmail.com](mailto:hafizsyedshahali@gmail.com)
