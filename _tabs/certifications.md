@@ -8,6 +8,15 @@ Certificates I've earned along the way. Most can be verified using the QR code o
 
 ## Cybersecurity
 
+**CPA (Certified PISF Associate)**, National CERT (PKCERT), Government of Pakistan, December 2026  
+Online course, certificate of completion.
+
+**Certified Incident Responder – Foundation**, National CERT (PKCERT), Government of Pakistan, December 2026  
+Online certification, certificate of completion.
+
+**Certified SOC Analyst – Fundamentals**, National CERT (PKCERT), Government of Pakistan, November 2026  
+Online certification, certificate of completion.
+
 **Junior Cybersecurity Analyst Career Path**, Cisco Networking Academy, November 2026  
 The full career path, covering network and system security, vulnerability and risk assessment, and incident response.
 
@@ -22,6 +31,14 @@ Network and application attacks, network defenses, and securing Windows and Linu
 
 **Introduction to Cybersecurity**, Cisco Networking Academy, October 2026  
 Cybersecurity fundamentals: data protection, threats, attacks and how to defend against them.
+
+## AI
+
+**Agentic AI Certified Foundations Associate**, Oracle, November 2026  
+Oracle Certified Foundations Associate, valid until November 2028. [Verify](https://catalog-education.oracle.com/ords/certview/sharebadge?id=cdf1c863ee4ff1c01ee887eb31065ab6bb09b2b6b81f12120a563d284d56e96b)
+
+**Cisco AI skills series**, Cisco Networking Academy, November 2026  
+Six courses: Introduction to Modern AI, Core Generative AI Skills, Prompt Like an Engineer, Optimizing Generative AI, Find Insights with AI, and AI Power User Launchpad.
 
 ## Networking and IT Fundamentals
 
@@ -41,6 +58,11 @@ Computer components, how they work together, and basic troubleshooting.
 
 **AWS Cloud Practitioner Essentials**, Amazon Web Services, October 2026  
 Core AWS services, the shared responsibility model, security, networking, storage and monitoring.
+
+## Language
+
+**EF SET English Certificate**, EF SET, November 2026  
+C1 Advanced. [Verify](https://cert.efset.org/mcgxoC)
 
 ## Hands-on SOC training
 
