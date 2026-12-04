@@ -6,6 +6,8 @@ order: 6
 
 I'm **Hafiz Syed Shah Ali**, an AI Engineer from Lahore, Pakistan, focused on SOC analysis and security automation: alert triage, log analysis and threat intelligence enrichment.
 
+I work as a Cybersecurity Analyst Intern at YAP, a digital banking and payments app (remote internship, since September 2026), monitoring and triaging security alerts with Splunk and Wazuh (SIEM).
+
 ## What I write here
 
 Regular technical posts on networking, endpoint and network defense, cloud security, threat management and SOC work. Each post explains one topic in my own words, with the logs, commands and questions that matter during an investigation.
